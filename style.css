@@ -1,0 +1,43 @@
+
+/* Step 3: Body background */
+body {
+    background-color: lightgray;
+}
+
+/* Step 5: All heading elements with class head */
+.head {
+    color: darkblue;
+}
+
+/* Step 6: Second heading background */
+#bglime {
+    background-color: lime;
+}
+
+/* Step 7: Second heading text color */
+h2#bglime {
+    color: red;
+}
+
+/* Step 8: All paragraphs white */
+p {
+    color: white;
+}
+
+/* Step 9: Second paragraph green */
+#para {
+    color: green;
+}
+
+/* Step 10: Word paragraph black and bigger */
+#para span {
+    color: black;
+    font-size: 25px;
+}
+
+/* Step 11: Style here without id or class */
+a {
+    color: red;
+    font-weight: bold;
+    text-decoration: none;
+}
